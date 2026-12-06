@@ -1,11 +1,13 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:171717,100:493267&height=130&section=header" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/LiterallyAxo/LiterallyAxo/refs/heads/main/Axo_comm_20261128182122.png" width="60%" alt="weezer" />
 
-  <h1>axo</h1>
+  <h2>axo</h2>
 
-  <p>claude fix my profile make no mistakes</p>
+  <samp>claude fix my profile make no mistakes</samp>
 
-  <a href="https://ransomware.delivery">NOT ransomware (my stuff)</a>
+  <sub>
+    <a href="https://ransomware.delivery">NOT ransomware</a>
+  </sub>
 </div>
 
 ## bio
